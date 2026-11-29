@@ -1,6 +1,6 @@
 ---
 tipo: indice
-actualizado: 2026-07-21
+actualizado: 2026-11-29
 ---
 
 # Índice de la wiki
@@ -50,6 +50,9 @@ página. Ver [[Sintesis]] para el panorama general.
   prospectos y contactos que gestiona en iMile (jun–jul 2026). (2026-07-21)
 - [[Busqueda-de-Empleo-2026]] — postulaciones en paralelo (Cubbo, Ferrero,
   Liverpool) y benchmark salarial. (2026-07-21)
+- [[Programacion-Semanal-MELI-STL1-Toluca-1]] — reporte acumulativo semanal de
+  conductores, rutas y descansos en MELI STL1 Toluca 1 (semana 30 nov–6 dic
+  2026). (2026-11-29)
 - [[Herramientas-CRM-y-Bases-Comerciales]] — resumen estructural de 14
   bases de clientes/leads (HubSpot, SAP, LinkedIn, eventos), sin
   contactos individuales de terceros. (2026-07-21)
